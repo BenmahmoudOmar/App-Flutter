@@ -1,3 +1,4 @@
+import 'package:firstproject/screens/onboard_screen.dart';
 import 'package:firstproject/screens/splash_screen.dart';
 import 'package:flutter/material.dart';
 
@@ -17,7 +18,7 @@ class MyApp extends StatelessWidget {
 
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home:Splashscreen(),
+      home:OnboardScreen(),
     );
   }
 }
